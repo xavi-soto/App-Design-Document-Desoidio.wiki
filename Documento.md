@@ -1,7 +1,7 @@
 # Resumen
-"Desoído" es una aplicación móvil diseñada para ofrecer una experiencia inmersiva en la exploración y comprensión de sonidos extintos, enfocándose en la conservación y su representación espacial. Al integrar descripciones textuales y relatos personales, la aplicación transforma la interacción con los paisajes sonoros en un viaje íntimo, conectando la identidad sonora de su entorno.
+**Desoído** es una aplicación móvil diseñada para ofrecer una experiencia inmersiva en la exploración y comprensión de sonidos extintos, enfocándose en la conservación y su representación espacial. Al integrar descripciones textuales y relatos personales, la aplicación transforma la interacción con los paisajes sonoros en un viaje íntimo, conectando la identidad sonora de su entorno.
 # Audiencia
-La aplicación "Desoído" está dirigida a un público amplio y diverso, abarcando desde jóvenes adultos hasta personas mayores, con un rango de edad aproximado entre 18 y 65 años. Los usuarios interesados en esta aplicación suelen ser aquellos con inclinaciones hacia la historia, la antropología, la conservación del patrimonio cultural, la música, y el arte sonoro.
+La aplicación **Desoído** está dirigida a un público amplio y diverso, abarcando desde jóvenes adultos hasta personas mayores, con un rango de edad aproximado entre 18 y 65 años. Los usuarios interesados en esta aplicación suelen ser aquellos con inclinaciones hacia la historia, la antropología, la conservación del patrimonio cultural, la música, y el arte sonoro.
 
 Además, se espera que la aplicación atraiga a académicos, investigadores, y estudiantes de disciplinas relacionadas con las ciencias sociales y humanas, así como a entusiastas del sonido y la tecnología.
 
