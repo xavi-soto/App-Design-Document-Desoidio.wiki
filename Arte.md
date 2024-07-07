@@ -1,2 +1,2 @@
 # Color
-![](https://ibb.co/wgRzJr9)
+![](http://imgfz.com/i/78cOSfX.png)
