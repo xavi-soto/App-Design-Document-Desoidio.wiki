@@ -1,7 +1,7 @@
 **Arte**
 * Color
 * Tipografía
-* Assets
+* Elementos Visuales
 * Pantallas
 
 
