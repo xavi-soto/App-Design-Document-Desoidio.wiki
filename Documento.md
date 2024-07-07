@@ -78,3 +78,24 @@ Cada vista estará gestionada por su correspondiente controlador para manejar la
 * NivelViewController: Controlador para la vista de nivel.
 * JuegoViewController: Controlador para la vista de juego.
 * ResultadosViewController: Controlador para la vista de resultados.
+
+## Hitos semanales
+### Semana 4 - Versión Usable
+* Configuración del Storyboard
+* UITabBarController
+* Dos View Controllers
+* Diseño de MovieTableViewCell
+* Implementación del modelo de Película
+* Implementación de NetworkingLayer
+* Implementación de PopularTableViewController
+* Implementación de DetailedMovieViewController
+### Semana 5 - Finalización de Funciones
+* Implementación de PersistenceLayer
+* Implementación de WishListTableViewController
+* Implementación de la funcionalidad para agregar películas a la lista de deseos desde DetailedMovieViewController
+### Semana 6 - Pulido Final
+* Finalización del diseño y layout para DetailedMovieViewController
+* Publicación en la App Store
+* Descripción de la App
+* Capturas de pantalla
+* Nombre de la App
