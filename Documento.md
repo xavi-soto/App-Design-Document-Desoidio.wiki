@@ -17,3 +17,64 @@ Al avanzar, Clara encuentra desafíos más complejos que requieren mayor atenci�
 Por otro lado, imaginemos a Alejandro, un investigador de 40 años, que utiliza la aplicación durante sus recorridos por la ciudad. Alejandro, usuario avanzado, abre "Desoído" varias veces al día, utilizando sus características para documentar y analizar sonidos extintos. Aprovecha la función de recopilación de descripciones sonoras para añadir sus observaciones y contribuciones, enriqueciendo la base de datos de la aplicación. La posibilidad de interactuar con el entorno sonoro en cualquier momento y lugar le proporciona una herramienta invaluable para su trabajo de campo y sus investigaciones académicas.
 
 En ambos casos, los usuarios de "Desoído" no solo experimentan la satisfacción de descubrir y preservar sonidos extintos, sino que también desarrollan una apreciación más profunda por la historia y la identidad sonora de su comunidad. La aplicación proporciona un medio para que las personas se conecten emocionalmente con su entorno, fomentando un sentido de pertenencia y responsabilidad hacia la conservación del patrimonio sonoro.
+
+
+
+# Tecnico
+
+## Modelo de Sonido
+* id: Int
+* nombre: String
+* descripcion: String
+* ubicacion: String
+* fechaRegistro: Date
+* archivoSonoro: Data
+* etiquetas: [String]
+
+## Modelo de Usuario
+* id: Int
+* nombre: String
+* correoElectronico: String
+* contraseña: String
+* fechaRegistro: Date
+* nivelActual: Int
+* sonidosDescubiertos: [Int] (referencias a id en Modelo de Sonido)
+
+## Modelo de Nivel
+* id: Int
+* nombre: String
+* descripcion: String
+* sonidosRequeridos: [Int] (referencias a id en Modelo de Sonido)
+* dificultad: Int
+
+## Modelo de Mapa
+* id: Int
+* nombre: String
+* descripcion: String
+* zonas: [Zona]
+
+## Modelo de Zona
+* id: Int
+* nombre: String
+* descripcion: String
+* coordenadas: [Double] (latitud y longitud)
+
+## Puntos de Vista
+Para ofrecer una experiencia de usuario intuitiva y atractiva, se crearán diversas vistas personalizadas en "Desoído". Estas son algunas de las vistas necesarias:
+
+Pantalla de Inicio: Presenta al usuario y proporciona acceso a la navegación principal.
+* Vista de Instrucciones: Proporciona una guía paso a paso para nuevos usuarios.
+* Vista de Mapa: Muestra un mapa interactivo con zonas desbloqueadas y bloqueadas.
+* Vista de Nivel: Presenta los detalles del nivel actual, incluyendo las pistas y objetivos.
+* Vista de Juego: Donde los usuarios interactúan con la aplicación para encontrar y reconocer sonidos.
+* Vista de Resultados: Muestra los resultados de cada nivel, incluyendo mensajes de éxito y sugerencias.
+
+## Controladores
+Cada vista estará gestionada por su correspondiente controlador para manejar la lógica y las interacciones del usuario:
+
+* InicioViewController: Controlador para la pantalla de inicio.
+* InstruccionesViewController: Controlador para la vista de instrucciones.
+* MapaViewController: Controlador para la vista de mapa.
+* NivelViewController: Controlador para la vista de nivel.
+* JuegoViewController: Controlador para la vista de juego.
+* ResultadosViewController: Controlador para la vista de resultados.
