@@ -98,4 +98,4 @@ Cada vista estará gestionada por su correspondiente controlador para manejar la
 * Publicación en la App Store
 * Descripción de la App
 * Capturas de pantalla
-* Nombre de la App
+* Nombre final de la App
