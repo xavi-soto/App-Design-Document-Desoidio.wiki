@@ -1,8 +1,19 @@
-# Resumen
+## Resumen
 **Desoído** es una aplicación móvil diseñada para ofrecer una experiencia inmersiva en la exploración y comprensión de sonidos extintos, enfocándose en la conservación y su representación espacial. Al integrar descripciones textuales y relatos personales, la aplicación transforma la interacción con los paisajes sonoros en un viaje íntimo, conectando la identidad sonora de su entorno.
-# Audiencia
+## Audiencia
 La aplicación **Desoído** está dirigida a un público amplio y diverso, abarcando desde jóvenes adultos hasta personas mayores, con un rango de edad aproximado entre 18 y 65 años. Los usuarios interesados en esta aplicación suelen ser aquellos con inclinaciones hacia la historia, la antropología, la conservación del patrimonio cultural, la música, y el arte sonoro.
 
 Además, se espera que la aplicación atraiga a académicos, investigadores, y estudiantes de disciplinas relacionadas con las ciencias sociales y humanas, así como a entusiastas del sonido y la tecnología.
 
 La aplicación será utilizada en diversas circunstancias a lo largo del día, ya sea durante momentos de ocio, en ambientes educativos, o como parte de proyectos de investigación y conservación. "Desoído" ofrece una plataforma para aquellos que buscan una conexión más profunda con su entorno sonoro y desean explorar la riqueza auditiva de su cultura y espacio geográfico. Al responder a las preguntas "¿A quién le importa?" y "¿por qué?", la aplicación destaca su relevancia para cualquier persona interesada en preservar y entender la identidad sonora, proporcionando un recurso valioso para la educación y la apreciación cultural. 
+
+## Experiencia
+Un usuario típico de "Desoído" abre la aplicación con la curiosidad de explorar los sonidos extintos de su entorno. Imaginemos a Clara, una estudiante de antropología de 22 años, que inicia la aplicación durante una tarde tranquila en su casa. Intrigada por la posibilidad de conectar con el pasado auditivo de su ciudad, selecciona su barrio como punto de partida.
+
+La pantalla inicial le da la bienvenida con una interfaz intuitiva y cálida, utilizando una paleta de colores terrosos que evocan nostalgia y conexión con el pasado. Clara sigue las instrucciones de la aplicación, que son claras y concisas, guiándola hacia la selección de un nivel. En el nivel uno, se le presenta una pista sonora acompañada de una imagen del barrio. Moviendo la imagen, Clara busca diferentes frecuencias hasta que encuentra el sonido correcto. Al lograrlo, un mensaje de "nivel superado" aparece, brindándole una sensación de logro y motivación para continuar.
+
+Al avanzar, Clara encuentra desafíos más complejos que requieren mayor atención y exploración. Cada sonido descubierto no solo es un logro, sino también una pieza del rompecabezas histórico y cultural de su entorno. A través de estas interacciones, Clara siente una profunda conexión con las historias y las vivencias de generaciones pasadas, transformando su percepción del entorno urbano en el que vive.
+
+Por otro lado, imaginemos a Alejandro, un investigador de 40 años, que utiliza la aplicación durante sus recorridos por la ciudad. Alejandro, usuario avanzado, abre "Desoído" varias veces al día, utilizando sus características para documentar y analizar sonidos extintos. Aprovecha la función de recopilación de descripciones sonoras para añadir sus observaciones y contribuciones, enriqueciendo la base de datos de la aplicación. La posibilidad de interactuar con el entorno sonoro en cualquier momento y lugar le proporciona una herramienta invaluable para su trabajo de campo y sus investigaciones académicas.
+
+En ambos casos, los usuarios de "Desoído" no solo experimentan la satisfacción de descubrir y preservar sonidos extintos, sino que también desarrollan una apreciación más profunda por la historia y la identidad sonora de su comunidad. La aplicación proporciona un medio para que las personas se conecten emocionalmente con su entorno, fomentando un sentido de pertenencia y responsabilidad hacia la conservación del patrimonio sonoro.
