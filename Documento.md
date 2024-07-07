@@ -79,7 +79,7 @@ Cada vista estará gestionada por su correspondiente controlador para manejar la
 * JuegoViewController: Controlador para la vista de juego.
 * ResultadosViewController: Controlador para la vista de resultados.
 
-## Hitos semanales
+# Hitos semanales
 ### Semana 4 - Versión Usable
 * Configuración del Storyboard
 * UITabBarController
