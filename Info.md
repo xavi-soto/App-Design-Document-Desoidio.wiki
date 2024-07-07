@@ -1,0 +1,1 @@
+Aquí encontraras categorizada la estructura de la App móvil. Arte y sus apartados, que incluye todo el diseño visual y la identidad. Documento donde se establece la dirección y construcción. 
