@@ -10,14 +10,15 @@
 * 5, 6, 7
 * 187, 187, 186
 # Tipografía
-* El Messiri
-> Medium
-> Semibold
-> Bold
-* Pt
-> 76 (Título)
-> 52 (Subtítulo)
-> 12 (Cuerpo)
-> 3 (Países)
+### El Messiri
+Medium
+Semibold
+Bold
+### Pt
+76 (Título)
+52 (Subtítulo)
+12 (Cuerpo)
+3 (Países)
+
 
 
