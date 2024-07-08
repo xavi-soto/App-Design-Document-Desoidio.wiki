@@ -1,4 +1,5 @@
 Bienvenido al App Design Document wiki
+
 **Arte**
 * Color
 * Tipografía
