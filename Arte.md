@@ -20,5 +20,14 @@
 * 12 (Cuerpo)
 * 3 (Países)
 # Elementos Visuales
-
+## Botones
+## Ventanas
+## Iconos
+## Personajes
+## Mapa
+# Pantallas
+## Inicio
+## Carga 
+## Mapa
+## Juego
 
