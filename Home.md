@@ -7,7 +7,7 @@ Bienvenido al App Design Document wiki
 * Pantallas
 
 
-**Documento**
+**Plan de Desarollo**
 * Resumen
 * Audiencia
 * Experiencia
